@@ -1,0 +1,6 @@
+[zos]
+access_key = PUT_YOUR_ACCESS_KEY_HERE
+secret_key = PUT_YOUR_SECRET_KEY_HERE
+bucket = your-bucket-name
+endpoint = hangzhou7.zos.ctyun.cn
+region = 200000003329
